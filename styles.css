@@ -319,6 +319,32 @@ a {
     margin-bottom: 8px;
 }
 
+/* Profile Photo - Circular */
+.profile-photo-container {
+    position: absolute;
+    top: 45%;
+    left: 15%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--accent-primary);
+    box-shadow: 0 15px 40px rgba(232, 90, 79, 0.4);
+    background: var(--card-bg);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+}
+
 .hero-role {
     font-size: 1.1rem;
     color: var(--accent-secondary);
@@ -354,6 +380,29 @@ a {
 .hero-location {
     font-size: 0.95rem;
     color: var(--accent-secondary);
+}
+
+.hero-resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 28px;
+    background: var(--accent-primary);
+    color: var(--card-bg);
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    margin-top: 20px;
+}
+
+.hero-resume-btn:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(232, 90, 79, 0.3);
+}
+
+.hero-resume-btn i {
+    font-size: 1.3rem;
 }
 
 /* Hero Illustration */
@@ -703,6 +752,49 @@ a {
 
 .connect-item i {
     font-size: 1.3rem;
+}
+
+/* Resume Button - Special Styling */
+.resume-link {
+    padding: 6px 16px;
+    border: 2px solid var(--accent-primary);
+    border-radius: 20px;
+    transition: all var(--transition-fast);
+}
+
+.resume-link:hover {
+    background: var(--accent-primary);
+    color: var(--bg-primary) !important;
+}
+
+.resume-link::after {
+    display: none;
+}
+
+.resume-btn {
+    background: linear-gradient(135deg, var(--accent-primary), var(--accent-dark));
+    border: 2px solid var(--accent-dark);
+    position: relative;
+    overflow: hidden;
+}
+
+.resume-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.resume-btn:hover::before {
+    left: 100%;
+}
+
+.resume-btn:hover {
+    box-shadow: 0 10px 35px rgba(232, 90, 79, 0.4);
 }
 
 /* =====================================================
