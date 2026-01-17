@@ -838,13 +838,14 @@ a {
     }
 
     .profile-photo-container {
-        position: relative;
-        top: auto;
-        left: auto;
-        transform: none;
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
         display: flex;
         justify-content: center;
         margin: 30px auto 20px;
+        width: 100%;
     }
 
     .profile-photo {
@@ -919,6 +920,22 @@ a {
 
     .hero-tagline {
         font-size: 1.6rem;
+    }
+
+    .profile-photo-container {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        transform: none !important;
+        display: flex;
+        justify-content: center;
+        margin: 30px auto 20px;
+        width: 100%;
+    }
+
+    .profile-photo {
+        width: 130px;
+        height: 130px;
     }
 
     .section-title {
