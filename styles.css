@@ -323,7 +323,7 @@ a {
 .profile-photo-container {
     position: absolute;
     top: 45%;
-    left: 15%;
+    left: 45%;
     transform: translate(-50%, -50%);
     z-index: 10;
 }
@@ -835,6 +835,21 @@ a {
 
     .hero-right {
         min-height: 250px;
+    }
+
+    .profile-photo-container {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        display: flex;
+        justify-content: center;
+        margin: 30px auto 20px;
+    }
+
+    .profile-photo {
+        width: 150px;
+        height: 150px;
     }
 
     .hero-name {
